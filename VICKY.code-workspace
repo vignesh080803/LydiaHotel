@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../html-youtube-tutorial-main"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "VICKY"
+	}
+}
